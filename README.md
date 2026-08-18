@@ -7,11 +7,12 @@ An [Atmos][atmos] environment for network communications based on
 [luasocket]:  https://lunarmodules.github.io/luasocket/
 
 [
+    [`v0.3`](https://github.com/lua-atmos/env-socket/tree/v0.3)  |
     [`v0.2`](https://github.com/lua-atmos/env-socket/tree/v0.2)  |
     [`v0.1`](https://github.com/lua-atmos/env-socket/tree/v0.1)
 ]
 
-Stable branch is [`v0.2`](https://github.com/lua-atmos/env-socket/tree/v0.2).
+Stable branch is [`v0.3`](https://github.com/lua-atmos/env-socket/tree/v0.3).
 
 # Install
 
@@ -19,7 +20,7 @@ Stable branch is [`v0.2`](https://github.com/lua-atmos/env-socket/tree/v0.2).
 sudo luarocks --lua-version=5.4 install atmos-env-socket
 ```
 
-Dependencies: `luasocket`, `atmos v0.7`
+Dependencies: `luasocket`, `atmos v0.8`
 
 # Run
 
